@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Lista de Libros</title>
+</head>
+
+<body>
+    <h1>Libros</h1>
+    <ul>
+        {% for libro in libros %}
+        <li>{{ libro.titulo }} - {{ libro.autor.nombre }}</li>
+        {% empty %}
+        <li>No hay libros disponibles.</li>
+        {% endfor %}
+    </ul>
+</body>
+
+</html>
